@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05090c">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="结构深渊：把数据结构期末复习变成一场错题 Roguelike 下潜。">
+  <title>结构深渊 · 错题 Roguelike</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050b0e'/%3E%3Cpath d='M32 10L52 21.5v21L32 54 12 42.5v-21L32 10z' fill='none' stroke='%232ee6c0' stroke-width='2.5'/%3E%3Cpath d='M32 20L43 26.5v13L32 46 21 39.5v-13L32 20z' fill='none' stroke='%232ee6c0' stroke-width='2' opacity='.7'/%3E%3Ccircle cx='32' cy='33' r='3' fill='%232ee6c0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <canvas id="abyss-canvas" class="abyss-canvas" aria-hidden="true"></canvas>
+  <div class="abyss-veil" aria-hidden="true"></div>
+  <div class="abyss-grain" aria-hidden="true"></div>
+
+  <div id="app" class="app" data-screen="boot">
+    <div class="boot-mark" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/questions.js"></script>
+  <script src="assets/js/scene.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

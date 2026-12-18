@@ -1,0 +1,4088 @@
+{
+  "stats": {
+    "total": 133,
+    "byChapter": {
+      "1": 20,
+      "2": 25,
+      "3": 25,
+      "4": 24,
+      "5": 14,
+      "6": 25
+    },
+    "byType": {
+      "single": 90,
+      "blank": 36,
+      "judge": 7
+    }
+  },
+  "questions": [
+    {
+      "id": "c01-q01",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 1,
+      "type": "single",
+      "stem": "算法在发生非法操作时可以作出相应处理的特性称为算法的（）。",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "健壮性",
+      "knowledge": "算法特性 · 健壮性",
+      "options": [
+        {
+          "label": "A",
+          "text": "高效性"
+        },
+        {
+          "label": "B",
+          "text": "易读性"
+        },
+        {
+          "label": "C",
+          "text": "正确性"
+        },
+        {
+          "label": "D",
+          "text": "健壮性"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q02",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 2,
+      "type": "single",
+      "stem": "数据的最小单位是（ ）。",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "数据项",
+      "knowledge": "数据项 · 最小单位",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据类型"
+        },
+        {
+          "label": "B",
+          "text": "数据元素"
+        },
+        {
+          "label": "C",
+          "text": "数据变量"
+        },
+        {
+          "label": "D",
+          "text": "数据项"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q03",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 3,
+      "type": "single",
+      "stem": "在数据结构中，与所使用的计算机无关的是（）。",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "逻辑结构",
+      "knowledge": "逻辑结构",
+      "options": [
+        {
+          "label": "A",
+          "text": "逻辑和存储结构"
+        },
+        {
+          "label": "B",
+          "text": "物理结构"
+        },
+        {
+          "label": "C",
+          "text": "存储结构"
+        },
+        {
+          "label": "D",
+          "text": "逻辑结构"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q04",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 4,
+      "type": "single",
+      "stem": "下列算法的时间复杂度是（ ）\nfor(i=0; i<n; i++)\nfor( j=0;j<n;j++)\nC[i][ j]=i+j;",
+      "answer": "A",
+      "rawAnswer": "A",
+      "correctText": "O(n{^2})",
+      "knowledge": "时间复杂度 · 嵌套循环",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n{^2})"
+        },
+        {
+          "label": "B",
+          "text": "O(2)"
+        },
+        {
+          "label": "C",
+          "text": "O(n)"
+        },
+        {
+          "label": "D",
+          "text": "O(log2n)"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q05",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 5,
+      "type": "single",
+      "stem": "数据结构通常是研究数据的（ ）及它们之间的相互关系。",
+      "answer": "A",
+      "rawAnswer": "A",
+      "correctText": "存储结构和逻辑结构",
+      "knowledge": "数据结构研究内容",
+      "options": [
+        {
+          "label": "A",
+          "text": "存储结构和逻辑结构"
+        },
+        {
+          "label": "B",
+          "text": "联系与逻辑"
+        },
+        {
+          "label": "C",
+          "text": "存储和抽象"
+        },
+        {
+          "label": "D",
+          "text": "联系和抽象"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q06",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 6,
+      "type": "single",
+      "stem": "在逻辑上可以把数据结构分成（ ）。",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "线性结构和非线性结构",
+      "knowledge": "逻辑结构分类",
+      "options": [
+        {
+          "label": "A",
+          "text": "动态结构和静态结构"
+        },
+        {
+          "label": "B",
+          "text": "紧凑结构和非紧凑结构"
+        },
+        {
+          "label": "C",
+          "text": "内部结构和外部结构"
+        },
+        {
+          "label": "D",
+          "text": "线性结构和非线性结构"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q07",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 7,
+      "type": "single",
+      "stem": "计算机算法必须具备输入、输出和（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：0.概述",
+      "correctText": "解决问题的有限运算步骤",
+      "knowledge": "算法特性 · 有穷性",
+      "options": [
+        {
+          "label": "A",
+          "text": "解决问题的有限运算步骤"
+        },
+        {
+          "label": "B",
+          "text": "计算方法"
+        },
+        {
+          "label": "C",
+          "text": "排序方法"
+        },
+        {
+          "label": "D",
+          "text": "程序设计方法"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q08",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 8,
+      "type": "single",
+      "stem": "算法能正确的实现预定功能的特性称为算法的（）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：0.概述",
+      "correctText": "正确性",
+      "knowledge": "算法特性 · 正确性",
+      "options": [
+        {
+          "label": "A",
+          "text": "高效性"
+        },
+        {
+          "label": "B",
+          "text": "健壮性"
+        },
+        {
+          "label": "C",
+          "text": "易读性"
+        },
+        {
+          "label": "D",
+          "text": "正确性"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q09",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 9,
+      "type": "single",
+      "stem": "下列时间复杂度中最坏的是（）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：0.概述",
+      "correctText": "O(n{^2})",
+      "knowledge": "时间复杂度比较",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n)"
+        },
+        {
+          "label": "B",
+          "text": "O(n{^2})"
+        },
+        {
+          "label": "C",
+          "text": "O(1)"
+        },
+        {
+          "label": "D",
+          "text": "O(log2n)"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q10",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 10,
+      "type": "single",
+      "stem": "以下任何两个结点之间都没有逻辑关系的是（）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：0.概述",
+      "correctText": "集合",
+      "knowledge": "集合结构",
+      "options": [
+        {
+          "label": "A",
+          "text": "线性结构"
+        },
+        {
+          "label": "B",
+          "text": "树形结构"
+        },
+        {
+          "label": "C",
+          "text": "图形结构"
+        },
+        {
+          "label": "D",
+          "text": "集合"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q11",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 11,
+      "type": "single",
+      "stem": "数据的基本单位是（）。",
+      "answer": "C",
+      "rawAnswer": "C",
+      "correctText": "数据元素",
+      "knowledge": "数据元素 · 基本单位",
+      "options": [
+        {
+          "label": "A",
+          "text": "文件"
+        },
+        {
+          "label": "B",
+          "text": "数据结构"
+        },
+        {
+          "label": "C",
+          "text": "数据元素"
+        },
+        {
+          "label": "D",
+          "text": "数据项"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q12",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 12,
+      "type": "blank",
+      "stem": "算法是一个( ) 的集合。",
+      "answer": null,
+      "rawAnswer": "（1）有穷指令",
+      "correctText": "有穷指令",
+      "knowledge": "算法定义",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "有穷指令",
+          "aliases": [
+            "有穷指令"
+          ],
+          "raw": "有穷指令"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q13",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 13,
+      "type": "blank",
+      "stem": "算法具有五个特性，分别是输入、输出、可行性、( ) 、有穷性。",
+      "answer": null,
+      "rawAnswer": "（1）确定性",
+      "correctText": "确定性",
+      "knowledge": "算法五特性",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "确定性",
+          "aliases": [
+            "确定性"
+          ],
+          "raw": "确定性"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q14",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 14,
+      "type": "blank",
+      "stem": "数据的存储结构又叫( ) 。",
+      "answer": null,
+      "rawAnswer": "（1）物理结构",
+      "correctText": "物理结构",
+      "knowledge": "存储结构",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "物理结构",
+          "aliases": [
+            "物理结构"
+          ],
+          "raw": "物理结构"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q15",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 15,
+      "type": "blank",
+      "stem": "算法的空间复杂度是指该算法所耗费的( )，它是该算法求解问题规模n的函数。",
+      "answer": null,
+      "rawAnswer": "（1）存储空间",
+      "correctText": "存储空间",
+      "knowledge": "空间复杂度",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "存储空间",
+          "aliases": [
+            "存储空间"
+          ],
+          "raw": "存储空间"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q16",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 16,
+      "type": "blank",
+      "stem": "线性结构中的元素之间存在( ) 的关系。",
+      "answer": null,
+      "rawAnswer": "（1）一对一",
+      "correctText": "一对一",
+      "knowledge": "线性结构",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "一对一",
+          "aliases": [
+            "一对一"
+          ],
+          "raw": "一对一"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q17",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 17,
+      "type": "blank",
+      "stem": "数据的存储结构主要有( )和( )两种基本方法。",
+      "answer": null,
+      "rawAnswer": "（1）顺序存储结构　（2）链式存储结构",
+      "correctText": "顺序存储结构；链式存储结构",
+      "knowledge": "存储的基本方法",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "顺序存储结构",
+          "aliases": [
+            "顺序存储结构"
+          ],
+          "raw": "顺序存储结构"
+        },
+        {
+          "index": 2,
+          "answer": "链式存储结构",
+          "aliases": [
+            "链式存储结构"
+          ],
+          "raw": "链式存储结构"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q18",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 18,
+      "type": "blank",
+      "stem": "数据结构主要研究数据的逻辑结构、存储结构和( )三个方面的内容。",
+      "answer": null,
+      "rawAnswer": "（1）算法（或运算）",
+      "correctText": "算法（或运算）",
+      "knowledge": "数据结构三要素",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "算法（或运算）",
+          "aliases": [
+            "算法（或运算）",
+            "算法",
+            "运算"
+          ],
+          "raw": "算法（或运算）"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q19",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 19,
+      "type": "blank",
+      "stem": "数据结构被定义为（D，R），其中D是数据的有限集合，R是D上的( )的有限集合。",
+      "answer": null,
+      "rawAnswer": "（1）关系",
+      "correctText": "关系",
+      "knowledge": "二元组 · 关系",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "关系",
+          "aliases": [
+            "关系"
+          ],
+          "raw": "关系"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c01-q20",
+      "sourceLabel": "第一章 绪论 作业题",
+      "sourceNumber": 20,
+      "type": "blank",
+      "stem": "数据逻辑结构除了集合以外，还包括线性结构、树形结构和( ).",
+      "answer": null,
+      "rawAnswer": "（1）图形结构",
+      "correctText": "图形结构",
+      "knowledge": "逻辑结构分类",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "图形结构",
+          "aliases": [
+            "图形结构"
+          ],
+          "raw": "图形结构"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q01",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 1,
+      "type": "single",
+      "stem": "在一个单链表HL为表头指针中，若要在指针q所指的结点的后面插入一个由指针p所指的结点，则执行 ( )。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：线性表",
+      "correctText": "p->next = q->next ; q->next = p;",
+      "knowledge": "单链表插入",
+      "options": [
+        {
+          "label": "A",
+          "text": "p->next = q->next ; q->next = p;"
+        },
+        {
+          "label": "B",
+          "text": "p->next = q->next; q = p;"
+        },
+        {
+          "label": "C",
+          "text": "q->next = p->next ; p->next = q;"
+        },
+        {
+          "label": "D",
+          "text": "q->next = p->next; p->next = q;"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q02",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 2,
+      "type": "single",
+      "stem": "设指针变量p指向双向链表中结点A，指针变量s指向被插入的结点X，则在结点A的后面插入结点X的操作序列为（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：线性表",
+      "correctText": "s->left=p；s->right=p->right；p->right->left=s； p->right=s；",
+      "knowledge": "双向链表插入",
+      "options": [
+        {
+          "label": "A",
+          "text": "p->right=s； p->right->left=s； s->left=p； s->right=p->right；"
+        },
+        {
+          "label": "B",
+          "text": "s->left=p；s->right=p->right；p->right->left=s； p->right=s；"
+        },
+        {
+          "label": "C",
+          "text": "s->left=p；s->right=p->right；p->right=s； p->right->left=s；"
+        },
+        {
+          "label": "D",
+          "text": "p->right=s； s->left=p； p->right->left=s； s->right=p->right；"
+        }
+      ],
+      "blanks": [],
+      "note": "注:双向链表的前驱指针为left，后继指针为right。",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q03",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 3,
+      "type": "single",
+      "stem": "链表HL为表头指针中，若要删除由指针p所指向结点的后继结点，则执行( ) 。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：线性表",
+      "correctText": "q = p->next ; p->next = q->next;",
+      "knowledge": "删除后继结点",
+      "options": [
+        {
+          "label": "A",
+          "text": "p->next = p->next->next; p->next = p;"
+        },
+        {
+          "label": "B",
+          "text": "q = p->next ; p->next = q->next;"
+        },
+        {
+          "label": "C",
+          "text": "q = p->next ; p->next = q;"
+        },
+        {
+          "label": "D",
+          "text": "q = p->next ; q->next = p->next;"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q04",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 4,
+      "type": "single",
+      "stem": "设一个顺序表中有n个元素，则读取第i个数组元素的平均时间复杂度为（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：线性表",
+      "correctText": "O(1)",
+      "knowledge": "顺序表随机存取",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(1)"
+        },
+        {
+          "label": "B",
+          "text": "O(log2n)"
+        },
+        {
+          "label": "C",
+          "text": "O(n)"
+        },
+        {
+          "label": "D",
+          "text": "O(n{^2})"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q05",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 5,
+      "type": "single",
+      "stem": "设一条单链表的头指针变量为head且该链表没有头结点，则其判空条件是（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：线性表",
+      "correctText": "head==0",
+      "knowledge": "单链表判空",
+      "options": [
+        {
+          "label": "A",
+          "text": "head!=0"
+        },
+        {
+          "label": "B",
+          "text": "head->next==0"
+        },
+        {
+          "label": "C",
+          "text": "head==0"
+        },
+        {
+          "label": "D",
+          "text": "head->next==head"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q06",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 6,
+      "type": "single",
+      "stem": "设顺序线性表中有n个数据元素，则删除表中第i个元素需要移动（ ）个元素。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：线性表",
+      "correctText": "n-i",
+      "knowledge": "顺序表删除",
+      "options": [
+        {
+          "label": "A",
+          "text": "n-1-I"
+        },
+        {
+          "label": "B",
+          "text": "n+l-i"
+        },
+        {
+          "label": "C",
+          "text": "n-i"
+        },
+        {
+          "label": "D",
+          "text": "i"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q07",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 7,
+      "type": "single",
+      "stem": "在一个长度为n的顺序存储线性表中，向第i个元素(1... i ...n)之前插入一个新元素时，需要从后向前依次后移 ( )个元素。.",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：线性表",
+      "correctText": "n-i+1",
+      "knowledge": "顺序表插入",
+      "options": [
+        {
+          "label": "A",
+          "text": "n-i"
+        },
+        {
+          "label": "B",
+          "text": "n-i+1"
+        },
+        {
+          "label": "C",
+          "text": "i"
+        },
+        {
+          "label": "D",
+          "text": "n-i-1"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q08",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 8,
+      "type": "single",
+      "stem": "常对顺序表进行的两种基本操作是（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：线性表",
+      "correctText": "查找和修改",
+      "knowledge": "顺序表基本操作",
+      "options": [
+        {
+          "label": "A",
+          "text": "索引和修改"
+        },
+        {
+          "label": "B",
+          "text": "查找和修改"
+        },
+        {
+          "label": "C",
+          "text": "查找与索引"
+        },
+        {
+          "label": "D",
+          "text": "建立与删除"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q09",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 9,
+      "type": "single",
+      "stem": "链表不具有的特点是（ ）。 【福州大学 1998 一、8 (2分)】",
+      "answer": "B",
+      "rawAnswer": "B",
+      "correctText": "可随机访问任一元素",
+      "knowledge": "链表的特点",
+      "options": [
+        {
+          "label": "A",
+          "text": "不必事先估计存储空间"
+        },
+        {
+          "label": "B",
+          "text": "可随机访问任一元素"
+        },
+        {
+          "label": "C",
+          "text": "插入、删除不需要移动元素"
+        },
+        {
+          "label": "D",
+          "text": "所需空间与线性长度成正比"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q10",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 10,
+      "type": "single",
+      "stem": "链式存储结构所占存储空间（）",
+      "answer": "B",
+      "rawAnswer": "B",
+      "correctText": "分两部分，一部分存储结点的值，另一部分存放表示结点间关系的指针",
+      "knowledge": "链式存储结构",
+      "options": [
+        {
+          "label": "A",
+          "text": "只有一部分，存储表示结点间关系的指针"
+        },
+        {
+          "label": "B",
+          "text": "分两部分，一部分存储结点的值，另一部分存放表示结点间关系的指针"
+        },
+        {
+          "label": "C",
+          "text": "分两部分，一部分存放结点的值，另一部分存放结点所占单元数"
+        },
+        {
+          "label": "D",
+          "text": "只有一部分，存放结点的值"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q11",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 11,
+      "type": "single",
+      "stem": "下面关于线性表的叙述错误的是（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：线性表",
+      "correctText": "线性表采用顺序存储便于插入和删除操作的实现",
+      "knowledge": "顺序表与链表的比较",
+      "options": [
+        {
+          "label": "A",
+          "text": "线性表采用顺序存储必须占用一片连续的存储空间"
+        },
+        {
+          "label": "B",
+          "text": "线性表采用链式存储不必占用一片连续的存储空间"
+        },
+        {
+          "label": "C",
+          "text": "线性表采用链式存储便于插入和删除操作的实现"
+        },
+        {
+          "label": "D",
+          "text": "线性表采用顺序存储便于插入和删除操作的实现"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q12",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 12,
+      "type": "single",
+      "stem": "设指针变量p指向单链表中结点A，若删除单链表中结点A，则需要修改指针的操作序列为（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：线性表",
+      "correctText": "q=p->next；p->data=q->data；p->next=q->next；free(q)；",
+      "knowledge": "删除指定结点",
+      "options": [
+        {
+          "label": "A",
+          "text": "q=p->next；p->data=q->data；free(q)；"
+        },
+        {
+          "label": "B",
+          "text": "q=p->next；p->data=q->data；p->next=q->next；free(q)；"
+        },
+        {
+          "label": "C",
+          "text": "q=p->next；p->next=q->next；free(q)；"
+        },
+        {
+          "label": "D",
+          "text": "q=p->next；q->data=p->data；p->next=q->next；free(q)；"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q13",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 13,
+      "type": "single",
+      "stem": "设指针q指向单链表中结点A，指针p指向单链表中结点A的后继结点B，指针s指向被插入的结点X，则在结点A和结点B插入结点X的操作序列为（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：线性表",
+      "correctText": "q->next=s； s->next=p；",
+      "knowledge": "单链表插入",
+      "options": [
+        {
+          "label": "A",
+          "text": "q->next=s； s->next=p；"
+        },
+        {
+          "label": "B",
+          "text": "p->next=s；s->next=q；"
+        },
+        {
+          "label": "C",
+          "text": "s->next=p->next；p->next=-s；"
+        },
+        {
+          "label": "D",
+          "text": "p->next=s->next；s->next=p；"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q14",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 14,
+      "type": "single",
+      "stem": "连续存储设计时，存储单元的地址（ ）。【中山大学 1999 一、1（1分）】",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "一定连续",
+      "knowledge": "连续存储",
+      "options": [
+        {
+          "label": "A",
+          "text": "部分连续，部分不连续"
+        },
+        {
+          "label": "B",
+          "text": "不一定连续"
+        },
+        {
+          "label": "C",
+          "text": "一定不连续"
+        },
+        {
+          "label": "D",
+          "text": "一定连续"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q15",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 15,
+      "type": "single",
+      "stem": "设指针变量p指向单向链表中结点A，若删除单向链表中结点A，则需要修改指针的操作序列为（ ）。（q是指向该类结点的指针）",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：线性表",
+      "correctText": "q=p->next;p->data=q->data;p->next=q->next;free(q);",
+      "knowledge": "删除当前结点",
+      "options": [
+        {
+          "label": "A",
+          "text": "q=p->next;q->data=p->data;p->next=q->next;free(q);"
+        },
+        {
+          "label": "B",
+          "text": "q=p->next; p->data=q->data; free(q);"
+        },
+        {
+          "label": "C",
+          "text": "q=p->next; p->next=q->next; free(q);"
+        },
+        {
+          "label": "D",
+          "text": "q=p->next;p->data=q->data;p->next=q->next;free(q);"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q16",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 16,
+      "type": "single",
+      "stem": "在一个单链表HL为表头指针中，若要向表头插入一个由指针p指向的结点，则执行( )。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：线性表",
+      "correctText": "p->next = HL->next; HL->next = p;",
+      "knowledge": "表头插入",
+      "options": [
+        {
+          "label": "A",
+          "text": "HL = p; p->next = HL;"
+        },
+        {
+          "label": "B",
+          "text": "p->next = HL; p = HL;"
+        },
+        {
+          "label": "C",
+          "text": "p->next = HL->next; HL->next = p;"
+        },
+        {
+          "label": "D",
+          "text": "p->next = HL; HL = p;"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q17",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 17,
+      "type": "single",
+      "stem": "线性表的表元存储方式有顺序存储和链式存储两种。试指出下列各表中使用的是何种存储方式：表2是( )存储方式。",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "循环链接",
+      "knowledge": "循环链表判断",
+      "options": [
+        {
+          "label": "A",
+          "text": "双向链接"
+        },
+        {
+          "label": "B",
+          "text": "单向链接"
+        },
+        {
+          "label": "C",
+          "text": "顺序循环"
+        },
+        {
+          "label": "D",
+          "text": "循环链接"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": "assets/images/c02-q17.png"
+    },
+    {
+      "id": "c02-q18",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 18,
+      "type": "blank",
+      "stem": "设顺序线性表中有n个数据元素，删除第i个位置上的数据元素需要移动表中( )个元素。",
+      "answer": null,
+      "rawAnswer": "（1）n-i",
+      "correctText": "n-i",
+      "knowledge": "顺序表删除",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "n-i",
+          "aliases": [
+            "n-i"
+          ],
+          "raw": "n-i"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q19",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 19,
+      "type": "blank",
+      "stem": "在线性表的顺序存储中，若一个元素的下标为i，则它的前驱元素的下标为( )，后继元素的下标为( )。",
+      "answer": null,
+      "rawAnswer": "（1）i-1　（2）i+1",
+      "correctText": "i-1；i+1",
+      "knowledge": "顺序表前驱与后继",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "i-1",
+          "aliases": [
+            "i-1"
+          ],
+          "raw": "i-1"
+        },
+        {
+          "index": 2,
+          "answer": "i+1",
+          "aliases": [
+            "i+1"
+          ],
+          "raw": "i+1"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q20",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 20,
+      "type": "blank",
+      "stem": "在双向链表中每个结点包含有两个指针域，一个指向其( ) 结点，另一个指向其( ) 结点。",
+      "answer": null,
+      "rawAnswer": "（1）前驱　（2）后继",
+      "correctText": "前驱；后继",
+      "knowledge": "双向链表指针域",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "前驱",
+          "aliases": [
+            "前驱"
+          ],
+          "raw": "前驱"
+        },
+        {
+          "index": 2,
+          "answer": "后继",
+          "aliases": [
+            "后继"
+          ],
+          "raw": "后继"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q21",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 21,
+      "type": "blank",
+      "stem": "在线性表的单链接存储结构中，每个结点包含有两个域，一个叫( ) 域，另一个叫( ) 域。",
+      "answer": null,
+      "rawAnswer": "（1）数据　（2）指针",
+      "correctText": "数据；指针",
+      "knowledge": "单链表结点域",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "数据",
+          "aliases": [
+            "数据"
+          ],
+          "raw": "数据"
+        },
+        {
+          "index": 2,
+          "answer": "指针",
+          "aliases": [
+            "指针"
+          ],
+          "raw": "指针"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q22",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 22,
+      "type": "blank",
+      "stem": "当线性表的数据元素在物理位置上是连续存储的时候，用( )比用链表好，其特点是可以进行随机存取。",
+      "answer": null,
+      "rawAnswer": "（1）顺序表",
+      "correctText": "顺序表",
+      "knowledge": "顺序表的随机存取",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "顺序表",
+          "aliases": [
+            "顺序表"
+          ],
+          "raw": "顺序表"
+        }
+      ],
+      "note": "",
+      "hint": "答案三选一：顺序表 、散列表、索引表",
+      "image": ""
+    },
+    {
+      "id": "c02-q23",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 23,
+      "type": "blank",
+      "stem": "在线性表的单链接存储中，若一个元素所在结点的地址为p，则其后继结点的地址为( )。",
+      "answer": null,
+      "rawAnswer": "（1）p->next",
+      "correctText": "p->next",
+      "knowledge": "单链表后继",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "p->next",
+          "aliases": [
+            "p->next"
+          ],
+          "raw": "p->next"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q24",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 24,
+      "type": "blank",
+      "stem": "设指针变量head指向双向链表中的头结点，指针变量p指向双向链表中的第一个结点，则指针变量p和指针变量head之间的关系是p=( )。",
+      "answer": null,
+      "rawAnswer": "（1）head->rlink",
+      "correctText": "head->rlink",
+      "knowledge": "双向链表头结点",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "head->rlink",
+          "aliases": [
+            "head->rlink"
+          ],
+          "raw": "head->rlink"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c02-q25",
+      "sourceLabel": "第二章 线性表 作业题",
+      "sourceNumber": 25,
+      "type": "blank",
+      "stem": "数据的物理结构主要包括( )和( )两种情况。",
+      "answer": null,
+      "rawAnswer": "（1）顺序存储结构;顺序存储　（2）链式存储结构;链式存储",
+      "correctText": "顺序存储结构；链式存储结构",
+      "knowledge": "物理结构分类",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "顺序存储结构",
+          "aliases": [
+            "顺序存储结构",
+            "顺序存储"
+          ],
+          "raw": "顺序存储结构;顺序存储"
+        },
+        {
+          "index": 2,
+          "answer": "链式存储结构",
+          "aliases": [
+            "链式存储结构",
+            "链式存储"
+          ],
+          "raw": "链式存储结构;链式存储"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q01",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 1,
+      "type": "single",
+      "stem": "在具有m个单元的顺序存储的循环队列中，假定front和rear分别为队头指针和队尾指针，则判断队空的条件为（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：队列",
+      "correctText": "rear ==front",
+      "knowledge": "循环队列判空",
+      "options": [
+        {
+          "label": "A",
+          "text": "(rear+2) % m==front"
+        },
+        {
+          "label": "B",
+          "text": "rear ==front"
+        },
+        {
+          "label": "C",
+          "text": "（rear－2）%m==front"
+        },
+        {
+          "label": "D",
+          "text": "(front+2) % m==rear"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q02",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 2,
+      "type": "single",
+      "stem": "若栈采用顺序存储结构，正常情况下往栈栈中插入一个元素，栈顶指针top的变化是（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：栈",
+      "correctText": "top++",
+      "knowledge": "顺序栈入栈",
+      "options": [
+        {
+          "label": "A",
+          "text": "top=1"
+        },
+        {
+          "label": "B",
+          "text": "top--"
+        },
+        {
+          "label": "C",
+          "text": "top不变"
+        },
+        {
+          "label": "D",
+          "text": "top++"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q03",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 3,
+      "type": "single",
+      "stem": "设指针变量front表示链队列的队头指针，指针变量rear表示链式队列的队尾指针，指针变量s指向将要入队列的结点X，则入队列的操作序列为（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：队列",
+      "correctText": "rear->next=s；rear=s；",
+      "knowledge": "链队列入队",
+      "options": [
+        {
+          "label": "A",
+          "text": "front->next=s；front=s；"
+        },
+        {
+          "label": "B",
+          "text": "s->next=rear；rear=s；"
+        },
+        {
+          "label": "C",
+          "text": "s->next=front；front=s；"
+        },
+        {
+          "label": "D",
+          "text": "rear->next=s；rear=s；"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q04",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 4,
+      "type": "single",
+      "stem": "当利用大小为M的数组循环存储一个队列时，该队列的最大长度是（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：队列",
+      "correctText": "M-1",
+      "knowledge": "循环队列容量",
+      "options": [
+        {
+          "label": "A",
+          "text": "M"
+        },
+        {
+          "label": "B",
+          "text": "M-2"
+        },
+        {
+          "label": "C",
+          "text": "M-1"
+        },
+        {
+          "label": "D",
+          "text": "M+1"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q05",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 5,
+      "type": "single",
+      "stem": "在一个顺序循环队列中，队头指针指向队头元素的（ ）位置。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：队列",
+      "correctText": "前一个",
+      "knowledge": "队头指针位置",
+      "options": [
+        {
+          "label": "A",
+          "text": "后一个"
+        },
+        {
+          "label": "B",
+          "text": "前一个"
+        },
+        {
+          "label": "C",
+          "text": "当前"
+        },
+        {
+          "label": "D",
+          "text": "最后"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q06",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 6,
+      "type": "single",
+      "stem": "设有一个栈，元素的进栈次序为（A,B,C,D,E），下列（ ）是不可能的出栈序列。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：栈",
+      "correctText": "EABCD",
+      "knowledge": "出栈序列判定",
+      "options": [
+        {
+          "label": "A",
+          "text": "EABCD"
+        },
+        {
+          "label": "B",
+          "text": "BCDEA"
+        },
+        {
+          "label": "C",
+          "text": "ABCDE"
+        },
+        {
+          "label": "D",
+          "text": "EDCBA"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q07",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 7,
+      "type": "single",
+      "stem": "链栈和顺序栈相比，有一个比较明显的优点是( )。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：栈",
+      "correctText": "通常不会出现栈满的情况",
+      "knowledge": "链栈的特点",
+      "options": [
+        {
+          "label": "A",
+          "text": "通常不会出现栈满的情况"
+        },
+        {
+          "label": "B",
+          "text": "不会出现栈空的情况"
+        },
+        {
+          "label": "C",
+          "text": "删除操作更加方便"
+        },
+        {
+          "label": "D",
+          "text": "插入操作更加方便"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q08",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 8,
+      "type": "single",
+      "stem": "用链接方式存储的队列，在进行删除运算时（ ）。【北方交通大学 2001 一、12（2分）】",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "仅修改尾指针",
+      "knowledge": "链队列删除",
+      "options": [
+        {
+          "label": "A",
+          "text": "头、尾指针都要修改"
+        },
+        {
+          "label": "B",
+          "text": "头、尾指针可能都要修改"
+        },
+        {
+          "label": "C",
+          "text": "仅修改头指针"
+        },
+        {
+          "label": "D",
+          "text": "仅修改尾指针"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q09",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 9,
+      "type": "single",
+      "stem": "用单链表表示的链式队列的队头在链表的( )位置。【清华大学 1998 一、1(2分)】",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "链头",
+      "knowledge": "链队列队头",
+      "options": [
+        {
+          "label": "A",
+          "text": "任意位置"
+        },
+        {
+          "label": "B",
+          "text": "链尾"
+        },
+        {
+          "label": "C",
+          "text": "链中"
+        },
+        {
+          "label": "D",
+          "text": "链头"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q10",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 10,
+      "type": "single",
+      "stem": "在解决计算机主机与打印机之间速度不匹配问题时通常设置一个打印缓冲区，该缓冲区应该是一个（ ）结构。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：队列",
+      "correctText": "队列",
+      "knowledge": "队列的应用",
+      "options": [
+        {
+          "label": "A",
+          "text": "数组"
+        },
+        {
+          "label": "B",
+          "text": "队列"
+        },
+        {
+          "label": "C",
+          "text": "线性表"
+        },
+        {
+          "label": "D",
+          "text": "栈"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q11",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 11,
+      "type": "single",
+      "stem": "在一个长度为M的数组空间中，循环顺序存储着一个队列，该队列的队头和队尾指针分别用front和rear表示，则该队列中的元素个数为（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：队列",
+      "correctText": "(rear-front+M)%M",
+      "knowledge": "循环队列元素个数",
+      "options": [
+        {
+          "label": "A",
+          "text": "(front-rear)%M"
+        },
+        {
+          "label": "B",
+          "text": "(rear-front+M)%M"
+        },
+        {
+          "label": "C",
+          "text": "(front+M)%M"
+        },
+        {
+          "label": "D",
+          "text": "(rear+M)%M"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q12",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 12,
+      "type": "single",
+      "stem": "表达式a*(b+c)-d的后缀表达式是( )。【南京理工大学 2001 一、2(1.5分)】",
+      "answer": "C",
+      "rawAnswer": "C",
+      "correctText": "abc+*d-",
+      "knowledge": "后缀表达式",
+      "options": [
+        {
+          "label": "A",
+          "text": "-+*abcd"
+        },
+        {
+          "label": "B",
+          "text": "abc*+d-"
+        },
+        {
+          "label": "C",
+          "text": "abc+*d-"
+        },
+        {
+          "label": "D",
+          "text": "abcd*+-"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q13",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 13,
+      "type": "single",
+      "stem": "设输入序列是1、2、3、……、n，经过栈的作用后输出序列的第一个元素是n，则输出序列中第i个输出元素是（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：栈",
+      "correctText": "n+1-i",
+      "knowledge": "栈的输出序列",
+      "options": [
+        {
+          "label": "A",
+          "text": "不能确定"
+        },
+        {
+          "label": "B",
+          "text": "n-1-i"
+        },
+        {
+          "label": "C",
+          "text": "n-i"
+        },
+        {
+          "label": "D",
+          "text": "n+1-i"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q14",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 14,
+      "type": "single",
+      "stem": "若栈采用顺序存储方式存储,现两栈共享空间V[1..m],top[i]代表第i个栈( i =1,2)栈顶,栈1的底在v[1],栈2的底在V[m],则栈满的条件是( )。【南京理工大学 1999 一、14(1分)】",
+      "answer": "C",
+      "rawAnswer": "C",
+      "correctText": "top[1]+1=top[2]",
+      "knowledge": "共享栈",
+      "options": [
+        {
+          "label": "A",
+          "text": "top[1]+top[2]=m"
+        },
+        {
+          "label": "B",
+          "text": "top[1]=top[2]"
+        },
+        {
+          "label": "C",
+          "text": "top[1]+1=top[2]"
+        },
+        {
+          "label": "D",
+          "text": "|top[2]-top[1]|=0"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q15",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 15,
+      "type": "single",
+      "stem": "在具有m个单元的顺序存储的循环队列中，假定front和rear分别为队头指针和队尾指针，则判断队满的条件为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：队列",
+      "correctText": "(rear+1) % m==front",
+      "knowledge": "循环队列判满",
+      "options": [
+        {
+          "label": "A",
+          "text": "（rear－1）%m==front"
+        },
+        {
+          "label": "B",
+          "text": "rear % m==front"
+        },
+        {
+          "label": "C",
+          "text": "(rear+1) % m==front"
+        },
+        {
+          "label": "D",
+          "text": "(front+1) % m==rear"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q16",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 16,
+      "type": "single",
+      "stem": "设顺序循环队列Ｑ［0：M-1］的头指针和尾指针分别为F和R，头指针F总是指向队头元素的前一位置，尾指针R总是指向队尾元素的当前位置，则该循环队列中的元素个数为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：队列",
+      "correctText": "(R-F+M)%M",
+      "knowledge": "循环队列计数",
+      "options": [
+        {
+          "label": "A",
+          "text": "F-R"
+        },
+        {
+          "label": "B",
+          "text": "(F-R+M)%M"
+        },
+        {
+          "label": "C",
+          "text": "(R-F+M)%M"
+        },
+        {
+          "label": "D",
+          "text": "R-F"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q17",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 17,
+      "type": "single",
+      "stem": "栈和队列的共同特点是( )。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：队列",
+      "correctText": "只允许在端点处插入和删除元素",
+      "knowledge": "栈与队列的共同点",
+      "options": [
+        {
+          "label": "A",
+          "text": "都是先进先出"
+        },
+        {
+          "label": "B",
+          "text": "都是先进后出"
+        },
+        {
+          "label": "C",
+          "text": "没有共同点"
+        },
+        {
+          "label": "D",
+          "text": "只允许在端点处插入和删除元素"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q18",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 18,
+      "type": "single",
+      "stem": "在一个具有n个单元的顺序栈中，假定以地址低端（即下标为0的单元）作为栈底，以top作为栈顶指针，当出栈时，top的变化为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：栈",
+      "correctText": "top=top-1",
+      "knowledge": "顺序栈出栈",
+      "options": [
+        {
+          "label": "A",
+          "text": "top=0"
+        },
+        {
+          "label": "B",
+          "text": "top=top+1"
+        },
+        {
+          "label": "C",
+          "text": "top=top-1"
+        },
+        {
+          "label": "D",
+          "text": "不变"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q19",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 19,
+      "type": "single",
+      "stem": "栈的插入和删除操作在（ ）进行。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：栈",
+      "correctText": "栈顶",
+      "knowledge": "栈的操作位置",
+      "options": [
+        {
+          "label": "A",
+          "text": "任意位置"
+        },
+        {
+          "label": "B",
+          "text": "栈底"
+        },
+        {
+          "label": "C",
+          "text": "指定位置"
+        },
+        {
+          "label": "D",
+          "text": "栈顶"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q20",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 20,
+      "type": "single",
+      "stem": "设栈S和队列Q的初始状态为空，元素e1、e2、e3、e4、e5、e6依次通过栈S，一个元素出栈后即进入队列Q，若6个元素出队的顺序是e2、e4、e3、e6、e5、e1，则栈S的容量至少应该是（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：栈",
+      "correctText": "3",
+      "knowledge": "栈容量分析",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q21",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 21,
+      "type": "blank",
+      "stem": "依次在初始为空的队列中插入元素a,b,c,d后，紧接着做了两次删除操作，此时的队头元素是( )，队尾元素是( )。",
+      "answer": null,
+      "rawAnswer": "（1）C;c　（2）D;d",
+      "correctText": "c；d",
+      "knowledge": "队列出入队",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "c",
+          "aliases": [
+            "C",
+            "c"
+          ],
+          "raw": "C;c"
+        },
+        {
+          "index": 2,
+          "answer": "d",
+          "aliases": [
+            "D",
+            "d"
+          ],
+          "raw": "D;d"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q22",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 22,
+      "type": "blank",
+      "stem": "队是遵循( )规则的线性表。",
+      "answer": null,
+      "rawAnswer": "（1）先进先出",
+      "correctText": "先进先出",
+      "knowledge": "队列定义",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "先进先出",
+          "aliases": [
+            "先进先出"
+          ],
+          "raw": "先进先出"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q23",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 23,
+      "type": "blank",
+      "stem": "循环队列的优点是可解决( )溢出问题。(填真/假)",
+      "answer": null,
+      "rawAnswer": "（1）假",
+      "correctText": "假",
+      "knowledge": "循环队列 · 假溢出",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "假",
+          "aliases": [
+            "假"
+          ],
+          "raw": "假"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q24",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 24,
+      "type": "blank",
+      "stem": "栈是遵循( )规则的线性表。",
+      "answer": null,
+      "rawAnswer": "（1）先进后出",
+      "correctText": "先进后出",
+      "knowledge": "栈定义",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "先进后出",
+          "aliases": [
+            "先进后出"
+          ],
+          "raw": "先进后出"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c03-q25",
+      "sourceLabel": "第三章 栈和队列 作业题",
+      "sourceNumber": 25,
+      "type": "blank",
+      "stem": "假设为循环队列分配的向量空间为Q[20]（下标从0开始），若队列的长度和队头指针值分别为13和17，则当前队尾指针的值为 ( ) 。",
+      "answer": null,
+      "rawAnswer": "10",
+      "correctText": "10",
+      "knowledge": "循环队列尾指针",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "10",
+          "aliases": [
+            "10"
+          ],
+          "raw": "10"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q01",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 1,
+      "type": "single",
+      "stem": "按照二叉树的定义，具有3个结点的二叉树有（ ）种。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：树",
+      "correctText": "5",
+      "knowledge": "二叉树的形态",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q02",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 2,
+      "type": "single",
+      "stem": "设某数据结构的二元组形式表示为A=（D，R），D={01，02，03，04，05，06，07，08，09}，R={<01，02>，<01，03>，<01，04>，<02，05>，<02，06>，<03，07>，<03，08>，<03，09>}，则数据结构A是（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：树",
+      "correctText": "树型结构",
+      "knowledge": "树的判定",
+      "options": [
+        {
+          "label": "A",
+          "text": "线性结构"
+        },
+        {
+          "label": "B",
+          "text": "树型结构"
+        },
+        {
+          "label": "C",
+          "text": "图型结构"
+        },
+        {
+          "label": "D",
+          "text": "物理结构"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q03",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 3,
+      "type": "single",
+      "stem": "设某棵二叉树中只有度数为0和度数为2的结点且度数为0的结点数为n，则这棵二叉中共有（ ）个结点。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：树",
+      "correctText": "2n-1",
+      "knowledge": "二叉树结点计数",
+      "options": [
+        {
+          "label": "A",
+          "text": "2n"
+        },
+        {
+          "label": "B",
+          "text": "n+l"
+        },
+        {
+          "label": "C",
+          "text": "2n-1"
+        },
+        {
+          "label": "D",
+          "text": "2n+l"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q04",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 4,
+      "type": "single",
+      "stem": "设某棵三叉树中有40个结点，则该三叉树的最小高度为（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：树",
+      "correctText": "4",
+      "knowledge": "三叉树最小高度",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q05",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 5,
+      "type": "single",
+      "stem": "二叉树的第k层的结点数最多为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：树",
+      "correctText": "2{^k-1}",
+      "knowledge": "二叉树每层最大结点数",
+      "options": [
+        {
+          "label": "A",
+          "text": "2{^k}+1"
+        },
+        {
+          "label": "B",
+          "text": "2{^k}-1"
+        },
+        {
+          "label": "C",
+          "text": "2{^k-1}"
+        },
+        {
+          "label": "D",
+          "text": "2{^k+1}"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q06",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 6,
+      "type": "single",
+      "stem": "有关二叉树下列说法正确的是( )。",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "一棵二叉树的度可以小于2",
+      "knowledge": "二叉树的度",
+      "options": [
+        {
+          "label": "A",
+          "text": "二叉树的度为2"
+        },
+        {
+          "label": "B",
+          "text": "二叉树中任何一个结点的度都为2"
+        },
+        {
+          "label": "C",
+          "text": "二叉树中至少有一个结点的度为2"
+        },
+        {
+          "label": "D",
+          "text": "一棵二叉树的度可以小于2"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q07",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 7,
+      "type": "single",
+      "stem": "设有一个10阶的下三角矩阵A（包括对角线），按照从上到下、从左到右的顺序存储到连续的55个存储单元中，每个数组元素占1个字节的存储空间，则A[5][4]地址与A[0][0]的地址之差为（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：线性表",
+      "correctText": "19",
+      "knowledge": "下三角矩阵地址",
+      "options": [
+        {
+          "label": "A",
+          "text": "28"
+        },
+        {
+          "label": "B",
+          "text": "55"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "19"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q08",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 8,
+      "type": "single",
+      "stem": "设高度为h的二叉树上只有度为0和度为2的结点，则此类二叉树中所包含的结点数至少为( )。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：树",
+      "correctText": "2{^h}-1",
+      "knowledge": "二叉树最少结点数",
+      "options": [
+        {
+          "label": "A",
+          "text": "h+1"
+        },
+        {
+          "label": "B",
+          "text": "2{^h}-1"
+        },
+        {
+          "label": "C",
+          "text": "2{^h+1}"
+        },
+        {
+          "label": "D",
+          "text": "2{^h}"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q09",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 9,
+      "type": "single",
+      "stem": "设某棵二叉树中有2000个结点，则该二叉树的最小高度为（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：树",
+      "correctText": "11",
+      "knowledge": "二叉树最小高度",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "11"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q10",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 10,
+      "type": "single",
+      "stem": "树最适合用来表示( )。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：树",
+      "correctText": "元素之间具有分支层次关系的数据",
+      "knowledge": "树的适用场景",
+      "options": [
+        {
+          "label": "A",
+          "text": "元素之间无联系的数据"
+        },
+        {
+          "label": "B",
+          "text": "无序数据元素"
+        },
+        {
+          "label": "C",
+          "text": "元素之间具有分支层次关系的数据"
+        },
+        {
+          "label": "D",
+          "text": "有序数据元素"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q11",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 11,
+      "type": "single",
+      "stem": "设按照从上到下、从左到右的顺序从1开始对完全二叉树进行顺序编号，则编号为i结点的左孩子结点的编号为（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：树",
+      "correctText": "2i",
+      "knowledge": "完全二叉树编号",
+      "options": [
+        {
+          "label": "A",
+          "text": "2i"
+        },
+        {
+          "label": "B",
+          "text": "i/2"
+        },
+        {
+          "label": "C",
+          "text": "2i-1"
+        },
+        {
+          "label": "D",
+          "text": "2i+1"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q12",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 12,
+      "type": "single",
+      "stem": "假定在一棵二叉树中，双分支结点数为15，单分支结点数为30，则叶子结点数为（ ）个。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：树",
+      "correctText": "16",
+      "knowledge": "叶子结点计数",
+      "options": [
+        {
+          "label": "A",
+          "text": "15"
+        },
+        {
+          "label": "B",
+          "text": "45"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "31"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q13",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 13,
+      "type": "single",
+      "stem": "设一棵完全二叉树中有65个结点，则该完全二叉树的深度为（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：树",
+      "correctText": "7",
+      "knowledge": "完全二叉树深度",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "7"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q14",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 14,
+      "type": "single",
+      "stem": "设一棵二叉树的深度为k，则该二叉树中最多有（ ）个结点。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：树",
+      "correctText": "2{^k}-1",
+      "knowledge": "二叉树最多结点数",
+      "options": [
+        {
+          "label": "A",
+          "text": "2{^K}-3"
+        },
+        {
+          "label": "B",
+          "text": "2{^k-2}"
+        },
+        {
+          "label": "C",
+          "text": "2{^k}"
+        },
+        {
+          "label": "D",
+          "text": "2{^k}-1"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q15",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 15,
+      "type": "single",
+      "stem": "设一维数组中有n个数组元素，则读取第i个数组元素的平均时间复杂度为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：线性表",
+      "correctText": "O(1)",
+      "knowledge": "数组随机存取",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n)"
+        },
+        {
+          "label": "B",
+          "text": "O(nlog2n)"
+        },
+        {
+          "label": "C",
+          "text": "O(1)"
+        },
+        {
+          "label": "D",
+          "text": "O(n{^2})"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q16",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 16,
+      "type": "single",
+      "stem": "对于一棵深度为4的三叉树，最多有（ ）个结点。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：树",
+      "correctText": "40",
+      "knowledge": "三叉树最多结点数",
+      "options": [
+        {
+          "label": "A",
+          "text": "40"
+        },
+        {
+          "label": "B",
+          "text": "30"
+        },
+        {
+          "label": "C",
+          "text": "36"
+        },
+        {
+          "label": "D",
+          "text": "54"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q17",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 17,
+      "type": "blank",
+      "stem": "完全二叉树中第5层上最少有( )个结点，最多有( )个结点。",
+      "answer": null,
+      "rawAnswer": "（1）1　（2）16",
+      "correctText": "1；16",
+      "knowledge": "完全二叉树每层结点数",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "1",
+          "aliases": [
+            "1"
+          ],
+          "raw": "1"
+        },
+        {
+          "index": 2,
+          "answer": "16",
+          "aliases": [
+            "16"
+          ],
+          "raw": "16"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q18",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 18,
+      "type": "blank",
+      "stem": "对具有N个结点的完全二叉树按照层次从上到下，每一层从左到右的次序对所有结点进行编号，编号为5的结点的双亲结点的编号为( )。",
+      "answer": null,
+      "rawAnswer": "（1）2",
+      "correctText": "2",
+      "knowledge": "完全二叉树双亲",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "2",
+          "aliases": [
+            "2"
+          ],
+          "raw": "2"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q19",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 19,
+      "type": "blank",
+      "stem": "如果结点A有 3个兄弟,而且B是A的双亲,则B的度是______。 【西安电子科技大学1999软件 一、4(2分)】",
+      "answer": null,
+      "rawAnswer": "（1）4",
+      "correctText": "4",
+      "knowledge": "结点的度",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "4",
+          "aliases": [
+            "4"
+          ],
+          "raw": "4"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q20",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 20,
+      "type": "blank",
+      "stem": "任何树中有且仅有一个结点没有前驱结点，该结点是树的（ ）。",
+      "answer": null,
+      "rawAnswer": "（1）根结点",
+      "correctText": "根结点",
+      "knowledge": "树的根结点",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "根结点",
+          "aliases": [
+            "根结点"
+          ],
+          "raw": "根结点"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q21",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 21,
+      "type": "blank",
+      "stem": "具有n个结点的满二叉树,其叶结点的个数是______。【北京大学 1994】",
+      "answer": null,
+      "rawAnswer": "（1）(n+1)/2",
+      "correctText": "(n+1)/2",
+      "knowledge": "满二叉树叶子数",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "(n+1)/2",
+          "aliases": [
+            "(n+1)/2"
+          ],
+          "raw": "(n+1)/2"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q22",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 22,
+      "type": "blank",
+      "stem": "树形结构中的元素之间存在( ) 的关系。",
+      "answer": null,
+      "rawAnswer": "（1）一对多",
+      "correctText": "一对多",
+      "knowledge": "树形结构",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "一对多",
+          "aliases": [
+            "一对多"
+          ],
+          "raw": "一对多"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q23",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 23,
+      "type": "blank",
+      "stem": "设一棵完全二叉树有128个结点，则该完全二叉树的深度为( )，有( )个叶子结点。",
+      "answer": null,
+      "rawAnswer": "（1）8　（2）64",
+      "correctText": "8；64",
+      "knowledge": "完全二叉树深度与叶子",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "8",
+          "aliases": [
+            "8"
+          ],
+          "raw": "8"
+        },
+        {
+          "index": 2,
+          "answer": "64",
+          "aliases": [
+            "64"
+          ],
+          "raw": "64"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c04-q24",
+      "sourceLabel": "第六章 树 作业题1",
+      "sourceNumber": 24,
+      "type": "blank",
+      "stem": "在树形结构中，除了树根结点以外，其余每个结点只有( ) 个前驱结点。",
+      "answer": null,
+      "rawAnswer": "（1）1",
+      "correctText": "1",
+      "knowledge": "树的前驱",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "1",
+          "aliases": [
+            "1"
+          ],
+          "raw": "1"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q01",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 1,
+      "type": "single",
+      "stem": "设森林F对应的二叉树为B,它有m个结点,B的根为p,p的右子树结点个数为n,森林F中第一棵树的结点个数是( )",
+      "answer": "C",
+      "rawAnswer": "C",
+      "correctText": "m-n",
+      "knowledge": "森林与二叉树",
+      "options": [
+        {
+          "label": "A",
+          "text": "n+1"
+        },
+        {
+          "label": "B",
+          "text": "条件不足,无法确定"
+        },
+        {
+          "label": "C",
+          "text": "m-n"
+        },
+        {
+          "label": "D",
+          "text": "m-n-1"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q02",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 2,
+      "type": "single",
+      "stem": "在下列存储形式中,哪一个不是树的存储形式?( )【北方交通大学 2001 一、23 (2分)】",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "顺序存储表示法",
+      "knowledge": "树的存储形式",
+      "options": [
+        {
+          "label": "A",
+          "text": "双亲表示法"
+        },
+        {
+          "label": "B",
+          "text": "孩子链表表示法"
+        },
+        {
+          "label": "C",
+          "text": "孩子兄弟表示法"
+        },
+        {
+          "label": "D",
+          "text": "顺序存储表示法"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q03",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 3,
+      "type": "single",
+      "stem": "设F是由T1、T2和T3三棵树组成的森林，T1、T2和T3的结点数分别为N1、N2和N3。与F对应的二叉树为B，则二叉树B的根结点的左子树的结点数为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：树",
+      "correctText": "N1-1",
+      "knowledge": "森林转二叉树",
+      "options": [
+        {
+          "label": "A",
+          "text": "N1+N3"
+        },
+        {
+          "label": "B",
+          "text": "N2-1"
+        },
+        {
+          "label": "C",
+          "text": "N1-1"
+        },
+        {
+          "label": "D",
+          "text": "N2+N3"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q04",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 4,
+      "type": "single",
+      "stem": "设某数据结构的二元组形式表示为A=（D，R），D={01，02，03，04，05，06，07，08，09}，R={<01，02>，<01，03>，<01，04>，<02，05>，<02，06>，<03，07>，<03，08>，<03，09>}，则数据结构A是（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：树",
+      "correctText": "树型结构",
+      "knowledge": "树的判定",
+      "options": [
+        {
+          "label": "A",
+          "text": "图型结构"
+        },
+        {
+          "label": "B",
+          "text": "树型结构"
+        },
+        {
+          "label": "C",
+          "text": "物理结构"
+        },
+        {
+          "label": "D",
+          "text": "线性结构"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q05",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 5,
+      "type": "single",
+      "stem": "设某棵三叉树中有40个结点，则该三叉树的最小高度为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：树",
+      "correctText": "4",
+      "knowledge": "三叉树最小高度",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q06",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 6,
+      "type": "blank",
+      "stem": "若深度为6的完全二叉树的第6层有3个叶子结点，则该二叉树一共有( )个结点。",
+      "answer": null,
+      "rawAnswer": "（1）34",
+      "correctText": "34",
+      "knowledge": "完全二叉树结点计数",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "34",
+          "aliases": [
+            "34"
+          ],
+          "raw": "34"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q07",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 7,
+      "type": "blank",
+      "stem": "在n个结点的二叉链表中，有( ) 个空指针域。",
+      "answer": null,
+      "rawAnswer": "（1）n+1",
+      "correctText": "n+1",
+      "knowledge": "二叉链表空指针域",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "n+1",
+          "aliases": [
+            "n+1"
+          ],
+          "raw": "n+1"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q08",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 8,
+      "type": "judge",
+      "stem": "完全二叉树的存储结构通常采用顺序存储结构。【南京航空航天大学 1996 六、3 (1分)】",
+      "answer": "对",
+      "rawAnswer": "对",
+      "correctText": "对",
+      "knowledge": "完全二叉树的存储",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q09",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 9,
+      "type": "judge",
+      "stem": "一棵有n个结点的二叉树,从上到下,从左到右用自然数依次给予编号,则编号为i的结点的左儿子的编号为2i(2i< n),右儿子是2i+1(2i+1<n)。【南京理工大学 1997 二、11 (2分)】",
+      "answer": "错",
+      "rawAnswer": "错",
+      "correctText": "错",
+      "knowledge": "二叉树编号规则",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q10",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 10,
+      "type": "judge",
+      "stem": "将一棵树转成二叉树,根结点没有左子树;【北京邮电大学 1999 二、2 (2分)】",
+      "answer": "错",
+      "rawAnswer": "错",
+      "correctText": "错",
+      "knowledge": "树转二叉树",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q11",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 11,
+      "type": "judge",
+      "stem": "二叉树只能用二叉链表表示。【南京理工大学 1997 二、6 (2分)】",
+      "answer": "错",
+      "rawAnswer": "错",
+      "correctText": "错",
+      "knowledge": "二叉树的存储",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q12",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 12,
+      "type": "judge",
+      "stem": "给定一棵树,可以找到唯一的一棵二叉树与之对应。【青岛大学 2001 一、5 (1分)】",
+      "answer": "对",
+      "rawAnswer": "对",
+      "correctText": "对",
+      "knowledge": "树与二叉树的对应",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q13",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 13,
+      "type": "judge",
+      "stem": "一棵树中的叶子数一定等于与其对应的二叉树的叶子数。【青岛大学 2002 一、5 (1分)】",
+      "answer": "错",
+      "rawAnswer": "错",
+      "correctText": "错",
+      "knowledge": "叶子数的对应关系",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c05-q14",
+      "sourceLabel": "第六章 树 作业题2",
+      "sourceNumber": 14,
+      "type": "judge",
+      "stem": "树形结构中元素之间存在一个对多个的关系。【燕山大学 1998 二、1 (2分)】",
+      "answer": "对",
+      "rawAnswer": "对",
+      "correctText": "对",
+      "knowledge": "树形结构的关系",
+      "options": [],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q01",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 1,
+      "type": "single",
+      "stem": "设某有向图的邻接表中有n个表头结点和m个表结点，则该图中有（ ）条有向边。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：图",
+      "correctText": "m",
+      "knowledge": "有向图邻接表",
+      "options": [
+        {
+          "label": "A",
+          "text": "n"
+        },
+        {
+          "label": "B",
+          "text": "n-1"
+        },
+        {
+          "label": "C",
+          "text": "m-1"
+        },
+        {
+          "label": "D",
+          "text": "m"
+        }
+      ],
+      "blanks": [],
+      "note": "注：表结点即边结点",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q02",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 2,
+      "type": "single",
+      "stem": "一个有n个结点的图，最少有1个连通分量，最多有（ ）个连通分量。【北京邮电大学 2000 二、5 （20/8分）】",
+      "answer": "C",
+      "rawAnswer": "C",
+      "correctText": "n",
+      "knowledge": "连通分量",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "n-1"
+        },
+        {
+          "label": "C",
+          "text": "n"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q03",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 3,
+      "type": "single",
+      "stem": "若无向图有K条边，则相应的邻接表中就有（ ）个表结点。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：图",
+      "correctText": "2K",
+      "knowledge": "无向图邻接表",
+      "options": [
+        {
+          "label": "A",
+          "text": "2K"
+        },
+        {
+          "label": "B",
+          "text": "K-1"
+        },
+        {
+          "label": "C",
+          "text": "K"
+        },
+        {
+          "label": "D",
+          "text": "K2"
+        }
+      ],
+      "blanks": [],
+      "note": "注：表结点即边结点",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q04",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 4,
+      "type": "single",
+      "stem": "一个有向无环图的拓扑排序序列（ ）是唯一的。【北京邮电大学 2001 一、3 （2分）】",
+      "answer": "C",
+      "rawAnswer": "C",
+      "correctText": "不一定",
+      "knowledge": "拓扑序列唯一性",
+      "options": [
+        {
+          "label": "A",
+          "text": "一定"
+        },
+        {
+          "label": "B",
+          "text": "以上都不对"
+        },
+        {
+          "label": "C",
+          "text": "不一定"
+        },
+        {
+          "label": "D",
+          "text": "以上都对"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q05",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 5,
+      "type": "single",
+      "stem": "设无向图G中的边的集合E={(a，b)，(a，e)，(a，c)，(b，e)，(e，d)，(d，f)，(f，c)}，则从顶点a出发进行深度优先遍历可以得到的一种顶点序列为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：图",
+      "correctText": "aedfcb",
+      "knowledge": "深度优先遍历",
+      "options": [
+        {
+          "label": "A",
+          "text": "aedfbc"
+        },
+        {
+          "label": "B",
+          "text": "acfebd"
+        },
+        {
+          "label": "C",
+          "text": "aedfcb"
+        },
+        {
+          "label": "D",
+          "text": "aebcfd"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q06",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 6,
+      "type": "single",
+      "stem": "对于一个不带权的无向图的邻接矩阵而言（ ）正确。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：图",
+      "correctText": "第i行的非零元素的数目与第i列的非零元素的数目相等",
+      "knowledge": "邻接矩阵性质",
+      "options": [
+        {
+          "label": "A",
+          "text": "矩阵中非全零的行的数目等于图中顶点的数目"
+        },
+        {
+          "label": "B",
+          "text": "矩阵中非零元素的数目等于图中边的数目"
+        },
+        {
+          "label": "C",
+          "text": "第i行的非零元素的数目与第i列的非零元素的数目相等"
+        },
+        {
+          "label": "D",
+          "text": "第i行与第i列的非零元素的总和等于第 i个顶点的度数。"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q07",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 7,
+      "type": "single",
+      "stem": "在有向图G的拓扑序列中，若顶点Vi在顶点Vj之前，则下列情形不可能出现的是（ ）。 【南京理工大学 2000 一、9 （1.5分）】",
+      "answer": "D",
+      "rawAnswer": "D",
+      "correctText": "G中有一条从Vj到Vi的路径",
+      "knowledge": "拓扑序列性质",
+      "options": [
+        {
+          "label": "A",
+          "text": "G中有一条从Vi到Vj的路径"
+        },
+        {
+          "label": "B",
+          "text": "G中有弧<Vi，Vj>"
+        },
+        {
+          "label": "C",
+          "text": "G中没有弧<Vi,Vj>"
+        },
+        {
+          "label": "D",
+          "text": "G中有一条从Vj到Vi的路径"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q08",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 8,
+      "type": "single",
+      "stem": "若某图的邻接表中的边结点数目为偶数，则该图（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：图",
+      "correctText": "可能是无向图，也可能是有向图",
+      "knowledge": "邻接表边结点奇偶",
+      "options": [
+        {
+          "label": "A",
+          "text": "一定是无向图"
+        },
+        {
+          "label": "B",
+          "text": "可能是无向图，也可能是有向图"
+        },
+        {
+          "label": "C",
+          "text": "可能是有向图"
+        },
+        {
+          "label": "D",
+          "text": "一定有偶数个顶点"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q09",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 9,
+      "type": "single",
+      "stem": "无向图G=(V,E),其中：V={a,b,c,d,e,f},E={(a,b),(a,e),(a,c),(b,e),(c,f),(f,d),(e,d)}，对该图进行深度优先遍历，得到的顶点序列正确的是（ ）。【南京理工大学 2001 一、14 （1.5分）】",
+      "answer": "B",
+      "rawAnswer": "B",
+      "correctText": "a,e,d,f,c,b",
+      "knowledge": "深度优先遍历",
+      "options": [
+        {
+          "label": "A",
+          "text": "a,b,e,c,d,f"
+        },
+        {
+          "label": "B",
+          "text": "a,e,d,f,c,b"
+        },
+        {
+          "label": "C",
+          "text": "a,c,f,e,b,d"
+        },
+        {
+          "label": "D",
+          "text": "a,e,b,c,f,d"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q10",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 10,
+      "type": "single",
+      "stem": "设某无向图中有n个顶点e条边，则该无向图中所有顶点的度之和为（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：图",
+      "correctText": "2e",
+      "knowledge": "无向图度数之和",
+      "options": [
+        {
+          "label": "A",
+          "text": "e"
+        },
+        {
+          "label": "B",
+          "text": "n"
+        },
+        {
+          "label": "C",
+          "text": "2e"
+        },
+        {
+          "label": "D",
+          "text": "2n"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q11",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 11,
+      "type": "single",
+      "stem": "在一个具有n个顶点的无向图中，要连通全部顶点至少需要（ ）条边。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：图",
+      "correctText": "n-1",
+      "knowledge": "连通图最少边数",
+      "options": [
+        {
+          "label": "A",
+          "text": "n+1"
+        },
+        {
+          "label": "B",
+          "text": "n-1"
+        },
+        {
+          "label": "C",
+          "text": "n"
+        },
+        {
+          "label": "D",
+          "text": "2n"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q12",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 12,
+      "type": "single",
+      "stem": "若某图的邻接表中的边结点数目为奇数，则该图（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：图",
+      "correctText": "一定是有向图",
+      "knowledge": "邻接表边结点奇偶",
+      "options": [
+        {
+          "label": "A",
+          "text": "可能是无向图"
+        },
+        {
+          "label": "B",
+          "text": "一定是有向图"
+        },
+        {
+          "label": "C",
+          "text": "一定有偶数个顶点"
+        },
+        {
+          "label": "D",
+          "text": "一定有奇数个顶点"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q13",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 13,
+      "type": "single",
+      "stem": "有向图的邻接表的第i个链表中的 边结点数目是第i个顶点的（ ）。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：图",
+      "correctText": "出度",
+      "knowledge": "有向图出度",
+      "options": [
+        {
+          "label": "A",
+          "text": "边数"
+        },
+        {
+          "label": "B",
+          "text": "出度"
+        },
+        {
+          "label": "C",
+          "text": "入度"
+        },
+        {
+          "label": "D",
+          "text": "度数"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q14",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 14,
+      "type": "single",
+      "stem": "设无向图G中有n个顶点e条边，则其对应的邻接表中的表头结点和表结点的个数分别为（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：图",
+      "correctText": "n，2e",
+      "knowledge": "邻接表表头与表结点",
+      "options": [
+        {
+          "label": "A",
+          "text": "2n，e"
+        },
+        {
+          "label": "B",
+          "text": "e，n"
+        },
+        {
+          "label": "C",
+          "text": "n，e"
+        },
+        {
+          "label": "D",
+          "text": "n，2e"
+        }
+      ],
+      "blanks": [],
+      "note": "注：表头结点即头结点，表结点即边结点。",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q15",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 15,
+      "type": "single",
+      "stem": "设用邻接矩阵A表示有向图G的存储结构，则有向图G中顶点i的入度为（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：图",
+      "correctText": "第i列非0元素的个数之和",
+      "knowledge": "邻接矩阵入度",
+      "options": [
+        {
+          "label": "A",
+          "text": "第i行非0元素的个数之和"
+        },
+        {
+          "label": "B",
+          "text": "第i行0元素的个数之和"
+        },
+        {
+          "label": "C",
+          "text": "第i列0元素的个数之和"
+        },
+        {
+          "label": "D",
+          "text": "第i列非0元素的个数之和"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q16",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 16,
+      "type": "single",
+      "stem": "设某完全无向图中有n个顶点，则该完全无向图中有（ ）条边。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：图",
+      "correctText": "n(n-1)/2",
+      "knowledge": "完全无向图边数",
+      "options": [
+        {
+          "label": "A",
+          "text": "n{^2}-1"
+        },
+        {
+          "label": "B",
+          "text": "n(n-1)/2"
+        },
+        {
+          "label": "C",
+          "text": "n{^2}"
+        },
+        {
+          "label": "D",
+          "text": "n(n-1)"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q17",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 17,
+      "type": "single",
+      "stem": "若具有n个顶点的无向图采用邻接矩阵存储方法，则该邻接矩阵一定为一个（ ）。",
+      "answer": "D",
+      "rawAnswer": "D　　知识点：图",
+      "correctText": "对称矩阵",
+      "knowledge": "无向图邻接矩阵",
+      "options": [
+        {
+          "label": "A",
+          "text": "一般矩阵"
+        },
+        {
+          "label": "B",
+          "text": "稀疏矩阵"
+        },
+        {
+          "label": "C",
+          "text": "对角矩阵"
+        },
+        {
+          "label": "D",
+          "text": "对称矩阵"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q18",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 18,
+      "type": "single",
+      "stem": "具有n个顶点的连通图的生成树一定有（ ）条边。",
+      "answer": "B",
+      "rawAnswer": "B　　知识点：图",
+      "correctText": "n-1",
+      "knowledge": "生成树边数",
+      "options": [
+        {
+          "label": "A",
+          "text": "n"
+        },
+        {
+          "label": "B",
+          "text": "n-1"
+        },
+        {
+          "label": "C",
+          "text": "n+1"
+        },
+        {
+          "label": "D",
+          "text": "2n"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q19",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 19,
+      "type": "single",
+      "stem": "设有向无环图G中的有向边集合E={<1，2>，<2，3>，<3，4>，<1，4>}，则下列属于该有向图G的一种拓扑排序序列的是（ ）。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：图",
+      "correctText": "1，2，3，4",
+      "knowledge": "拓扑排序",
+      "options": [
+        {
+          "label": "A",
+          "text": "1，4，2，3"
+        },
+        {
+          "label": "B",
+          "text": "1，2，4，3"
+        },
+        {
+          "label": "C",
+          "text": "1，2，3，4"
+        },
+        {
+          "label": "D",
+          "text": "2，3，4，1"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q20",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 20,
+      "type": "single",
+      "stem": "对于一个具有n个顶点的无向图，若采用邻接表表示，则存放头结点的数组的大小是（ ）。",
+      "answer": "A",
+      "rawAnswer": "A　　知识点：图",
+      "correctText": "n",
+      "knowledge": "邻接表头结点数组",
+      "options": [
+        {
+          "label": "A",
+          "text": "n"
+        },
+        {
+          "label": "B",
+          "text": "n-1"
+        },
+        {
+          "label": "C",
+          "text": "n+1"
+        },
+        {
+          "label": "D",
+          "text": "n+边数"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q21",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 21,
+      "type": "single",
+      "stem": "在一个图中，所有顶点的度数之和等于所有边数的（ ）倍。",
+      "answer": "C",
+      "rawAnswer": "C　　知识点：图",
+      "correctText": "2",
+      "knowledge": "度数之和与边数",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "1/2"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "blanks": [],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q22",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 22,
+      "type": "blank",
+      "stem": "图的主要存储结构有两种，分别是( )和( )。",
+      "answer": null,
+      "rawAnswer": "（1）邻接矩阵　（2）邻接表",
+      "correctText": "邻接矩阵；邻接表",
+      "knowledge": "图的存储结构",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "邻接矩阵",
+          "aliases": [
+            "邻接矩阵"
+          ],
+          "raw": "邻接矩阵"
+        },
+        {
+          "index": 2,
+          "answer": "邻接表",
+          "aliases": [
+            "邻接表"
+          ],
+          "raw": "邻接表"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q23",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 23,
+      "type": "blank",
+      "stem": "设有向图G用邻接矩阵A[n][n]作为存储结构，则该邻接矩阵中第i行上所有元素之和等于顶点i的( )，第i列上所有元素之和等于顶点i的( )。",
+      "answer": null,
+      "rawAnswer": "（1）出度　（2）入度",
+      "correctText": "出度；入度",
+      "knowledge": "邻接矩阵出度入度",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "出度",
+          "aliases": [
+            "出度"
+          ],
+          "raw": "出度"
+        },
+        {
+          "index": 2,
+          "answer": "入度",
+          "aliases": [
+            "入度"
+          ],
+          "raw": "入度"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q24",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 24,
+      "type": "blank",
+      "stem": "设连通图G中有n个顶点e条边，则对应的最小生成树上有( )条边。",
+      "answer": null,
+      "rawAnswer": "（1）n-1",
+      "correctText": "n-1",
+      "knowledge": "最小生成树边数",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "n-1",
+          "aliases": [
+            "n-1"
+          ],
+          "raw": "n-1"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    },
+    {
+      "id": "c06-q25",
+      "sourceLabel": "第八章 图 作业题",
+      "sourceNumber": 25,
+      "type": "blank",
+      "stem": "设无向图G中有n个顶点，则该无向图中每个顶点的度数最多是( )。",
+      "answer": null,
+      "rawAnswer": "（1）n-1",
+      "correctText": "n-1",
+      "knowledge": "无向图最大度数",
+      "options": [],
+      "blanks": [
+        {
+          "index": 1,
+          "answer": "n-1",
+          "aliases": [
+            "n-1"
+          ],
+          "raw": "n-1"
+        }
+      ],
+      "note": "",
+      "hint": "",
+      "image": ""
+    }
+  ]
+}
